@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "107766075238",
+    "project_id": "el-huesos-barber-app",
+    "storage_bucket": "el-huesos-barber-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:107766075238:android:57d1abafeef7823a45c2a7",
+        "android_client_info": {
+          "package_name": "com.elhuesos.barberia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9kuADNXU5okNDZa1Rq0DBE5MH0ITDpJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

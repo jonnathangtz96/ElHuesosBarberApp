@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="RESERVAR CITA"
+            android:textColor="#D4AF37"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="1. SELECCIONA TU BARBERO"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:scrollbars="none">
+            <RadioGroup
+                android:id="@+id/grupoBarberos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="2. SELECCIONA LA FECHA"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold" />
+
+        <CalendarView
+            android:id="@+id/calendarioCitas"
+            android:layout_width="match_parent"
+            android:layout_height="320dp"
+            android:layout_marginTop="10dp"
+            android:background="#1A1A1A"
+            android:theme="@style/Theme.AppCompat" />
+
+        <EditText
+            android:id="@+id/etNombreClienteManual"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="15dp"
+            android:background="@drawable/cuadro_menu"
+            android:hint="Nombre del Cliente (Admin)"
+            android:padding="12dp"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#888888"
+            android:visibility="gone" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="3. ¿QUÉ SERVICIOS NECESITAS?"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tipo de Corte:"
+            android:textColor="#D4AF37"
+            android:layout_marginTop="10dp"
+            android:textSize="12sp" />
+
+        <Spinner
+            android:id="@+id/spinnerCorte"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/cuadro_menu"
+            android:padding="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Servicio de Barba:"
+            android:textColor="#D4AF37"
+            android:layout_marginTop="15dp"
+            android:textSize="12sp" />
+
+        <Spinner
+            android:id="@+id/spinnerBarba"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="5dp"
+            android:background="@drawable/cuadro_menu"
+            android:padding="10dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="4. HORARIOS DISPONIBLES"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="25dp"
+            android:textStyle="bold" />
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:scrollbars="none">
+            <RadioGroup
+                android:id="@+id/grupoHoras"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal" />
+        </HorizontalScrollView>
+
+        <Button
+            android:id="@+id/btnConfirmarReserva"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#D4AF37"
+            android:text="CONFIRMAR RESERVA"
+            android:textColor="#000000"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnRegresarAgendar"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"
+            android:backgroundTint="#1A1A1A"
+            android:text="REGRESAR"
+            android:textColor="#D4AF37"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+</ScrollView>
